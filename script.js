@@ -266,7 +266,7 @@ function initPrayerTimes() {
   }
 
 
-  const MAX_POSTERS = 25;
+  const MAX_POSTERS = 40;
   let posterImages = [];
   let posterIndex = 0;
 
